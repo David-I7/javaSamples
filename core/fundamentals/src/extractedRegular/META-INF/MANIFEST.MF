@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Main-Class: com.regular.Main
+Class-Path: math.jar
+Created-By: 25.0.2 (Oracle Corporation)
+
