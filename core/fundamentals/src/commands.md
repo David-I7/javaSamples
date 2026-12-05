@@ -1,15 +1,15 @@
 ## Creating an executable jar with no additional libraries (has a main class in the mainfest file)
 
 ```bash
-    javac --sourcepath srcSimple -d outSimple src/main/java/com/example/Main.java
+    javac --sourcepath srcSimple -d outSimple src/main/java/com/example/Main.java.java
 ```
 
 ```bash
-    java -cp outSimple com.example.Main
+    java -cp outSimple com.example.Main.java
 ```
 
 ```bash
-    jar --create --file outSimple.jar --main-class com.example.Main  -C outSimple .
+    jar --create --file outSimple.jar --main-class com.example.Main.java  -C outSimple .
 ```
 
 Java automatically adds this jar to the classpath.
@@ -41,15 +41,15 @@ Java automatically adds this jar to the classpath.
 ### Create executable jar without classpath
 
 ```bash
-    javac --source-path srcRegular -cp "math.jar" -d outRegular srcRegular/com/regular/Main.java
+    javac --source-path srcRegular -cp "math.jar" -d outRegular srcRegular/com/regular/Main.java.java
 ```
 
 ```bash
-    java -cp "math.jar;outRegular.jar" com.regular.Main
+    java -cp "math.jar;outRegular.jar" com.regular.Main.java
 ```
 
 ```bash
-    jar --create --file outRegular.jar --main-class com.regular.Main -C outRegular .
+    jar --create --file outRegular.jar --main-class com.regular.Main.java -C outRegular .
 ```
 
 ```bash
@@ -69,7 +69,7 @@ Java automatically adds this jar to the classpath.
 ## Create a fat jar
 
 ```bash
-    javac --source-path srcFat -cp "math.jar" -d outFat srcFat/com/fat/Main.jav
+    javac --source-path srcFat -cp "math.jar" -d outFat srcFat/com/fat/Main.java.jav
 ```
 
 ```bash
@@ -79,6 +79,6 @@ Java automatically adds this jar to the classpath.
 ```
 
 ```bash
-    jar --create --file uber.jar --main-class com.fat.Main -C allExtractedJars .
+    jar --create --file uber.jar --main-class com.fat.Main.java -C allExtractedJars .
     java -jar uber.jar
 ```
