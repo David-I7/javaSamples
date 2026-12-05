@@ -390,6 +390,14 @@ System.out.println(token.type()); // java.util.List<java.lang.String>
 
 Why does this work despite erasure? Erasure removes type arguments from **instances**, not from **class definitions**. Writing `new TypeToken<List<String>>() {}` creates an anonymous subclass whose superclass in the classfile `Signature` attribute is permanently recorded as `TypeToken<List<String>>`. `getGenericSuperclass()` reads that metadata back at runtime.
 
+```java
+    TypeToken<List<Integer>> token =
+        new TypeToken<List<Integer>>() {};
+    // Transforms to
+    // public class TypeToken_List_Integer extends TypeToken<List<Integer>> {
+    //     public TypeToken_List_Integer() { super();}
+    //  }
+```
 ---
 
 # Exercises
