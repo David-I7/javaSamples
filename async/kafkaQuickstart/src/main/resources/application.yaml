@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: kafkaDemo
+
+  kafka:
+    consumer:
+      auto-offset-reset: earliest
