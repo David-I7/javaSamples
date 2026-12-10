@@ -1,16 +1,26 @@
-# Core Java
-
-## Java Platform & Development Environment
-
-This chapter explains what the Java platform consists of, how Java
-source code becomes executable, what the JDK/JVM/JRE terms mean, how to
-work with the command-line tools, and how to organize a development
-environment.
+# Java Platform & Development Environment
 
 The examples use **Java 25 LTS** as the reference release. Most concepts
-also apply to earlier supported Java releases. When working on an
-existing project, always use the Java version required by that project
-rather than changing versions arbitrarily.
+also apply to earlier supported Java releases.
+
+## Table of contents
+
+- [1. What is Java?](#1-what-is-java)
+- [2. JDK, JVM and JRE](#2-jdk-jvm-and-jre)
+- [3. Java distributions and vendors](#3-java-distributions-and-vendors)
+- [4. Java versions, releases and LTS](#4-java-versions-releases-and-lts)
+- [5. The Java compilation and execution lifecycle](#5-the-java-compilation-and-execution-lifecycle)
+- [6. The `main` method and the Java launcher](#6-the-main-method-and-the-java-launcher)
+- [7. Essential command-line tools](#7-essential-command-line-tools)
+- [8. Classpath and module path](#8-classpath-and-module-path)
+- [9. Environment variables and installation configuration](#9-environment-variables-and-installation-configuration)
+- [10. IDEs and development environments](#10-ides-and-development-environments)
+- [11. Source-file organization and naming](#11-source-file-organization-and-naming)
+- [12. Source-file launch mode](#12-source-file-launch-mode)
+- [13. Common mistakes and misconceptions](#13-common-mistakes-and-misconceptions)
+- [Exercises](#exercises)
+- [Knowledge Checklist](#knowledge-checklist)
+- [Documentation & Reference Links](#documentation--reference-links)
 
 ------------------------------------------------------------------------
 

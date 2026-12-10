@@ -1,8 +1,18 @@
 # Packages, modules, and access control
 
-You already covered basic packages, classpath resolution, JARs, manifests, and package-private visibility in chapters 1 and 3. This chapter picks up where those stopped: Java 25 module imports, the Java Platform Module System (JPMS), reflection under strong encapsulation, split packages, migration from the classpath, `ServiceLoader`, and the `jdeps` and `jlink` tools.
-
 All examples target Java 25 LTS and compile without preview flags.
+
+## Table of contents
+
+- [1. Static imports and Java 25 module imports](#1-static-imports-and-java-25-module-imports)
+- [2. Why JPMS exists](#2-why-jpms-exists)
+- [3. `module-info.java`: `requires`, `exports`, and implied readability](#3-module-infojava-requires-exports-and-implied-readability)
+- [4. Strong encapsulation, `opens`, and deep reflection](#4-strong-encapsulation-opens-and-deep-reflection)
+- [5. Split packages](#5-split-packages)
+- [6. Named, automatic, and unnamed modules](#6-named-automatic-and-unnamed-modules)
+- [7. Modular JARs, `jdeps`, and `jlink`](#7-modular-jars-jdeps-and-jlink)
+- [8. `ServiceLoader` with `uses` and `provides ... with`](#8-serviceloader-with-uses-and-provides--with)
+- [Exercises](#exercises)
 
 ## 1. Static imports and Java 25 module imports
 

@@ -1,8 +1,20 @@
 # Collections Framework
 
-This chapter skips basic `list.add()` and `map.put()` usage and focuses on how the JDK collections actually work under the hood: the Java 21+ sequenced interfaces, backed views, why `LinkedList` loses to `ArrayList` and `ArrayDeque`, `HashMap` bucket layout and treeification, `LinkedHashMap` LRU caches, `NavigableMap` and `PriorityQueue` invariants, `Comparable` consistency with `equals`, unmodifiable views vs immutable factories, `modCount` fail-fast detection, and core concurrent collections.
-
 All examples target Java 25 LTS and compile without preview flags.
+
+## Table of contents
+
+- [1. Collection hierarchy and sequenced collections](#1-collection-hierarchy-and-sequenced-collections)
+- [2. Iterators and live collection views](#2-iterators-and-live-collection-views)
+- [3. `ArrayList` vs `LinkedList` vs `ArrayDeque`](#3-arraylist-vs-linkedlist-vs-arraydeque)
+- [4. `HashMap` internals and hashing traps](#4-hashmap-internals-and-hashing-traps)
+- [5. Specialized sets and maps](#5-specialized-sets-and-maps)
+- [6. Sorted structures and binary heaps](#6-sorted-structures-and-binary-heaps)
+- [7. `Comparable`, `Comparator`, and sorting](#7-comparable-comparator-and-sorting)
+- [8. Unmodifiable views vs immutable collections](#8-unmodifiable-views-vs-immutable-collections)
+- [9. Fail-fast iterators and concurrent collections](#9-fail-fast-iterators-and-concurrent-collections)
+- [10. Complexity and memory tradeoffs](#10-complexity-and-memory-tradeoffs)
+- [Exercises](#exercises)
 
 ## 1. Collection hierarchy and sequenced collections
 

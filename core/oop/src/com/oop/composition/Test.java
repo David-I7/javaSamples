@@ -99,14 +99,21 @@ class Outer {
         }
 
         void method2() {
-            int x = 10;
+            int x = 1000;
 
             class Inner {
                 void print() {
                     System.out.println(x);
                 }
             }
-            new Inner().print();
+            new Inner().print(); // 1000
+        }
+    }
+
+    static class Inner3 {
+        void method(){
+            // Fails
+            //System.out.println(x);
         }
     }
 }

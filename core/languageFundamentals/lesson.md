@@ -1,8 +1,18 @@
 # Language fundamentals: modern Java and gotchas
 
-This chapter skips beginner syntax and covers the parts of core Java that still cause bugs in production code, along with modern Java 25 features you will use in every chapter after this one.
-
 All examples target **Java 25 LTS** and compile without preview flags.
+
+## Table of contents
+
+- [1. Type conversions, numeric promotion, and narrowing traps](#1-type-conversions-numeric-promotion-and-narrowing-traps)
+- [2. Strings, immutability, string pool, and interning](#2-strings-immutability-string-pool-and-interning)
+- [3. `StringBuilder` and `StringBuffer`](#3-stringbuilder-and-stringbuffer)
+- [4. Wrapper classes, autoboxing, and unboxing traps](#4-wrapper-classes-autoboxing-and-unboxing-traps)
+- [5. Varargs](#5-varargs)
+- [6. Enums](#6-enums)
+- [7. Switch expressions](#7-switch-expressions)
+- [8. Pattern matching](#8-pattern-matching)
+- [Exercises](#exercises)
 
 ## 1. Type conversions, numeric promotion, and narrowing traps
 

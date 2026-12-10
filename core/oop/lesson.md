@@ -1,8 +1,19 @@
 # Object-oriented programming: modern Java and deep dive
 
-This chapter skips basic class syntax and focuses on how Java initializes objects, enforces visibility, models data with records and sealed types, and trips up developers with inheritance, `equals`/`hashCode`, and hidden outer references.
-
 All examples target Java 25 LTS and compile without preview flags.
+
+## Table of contents
+
+- [1. Static vs instance initialization order](#1-static-vs-instance-initialization-order)
+- [2. Access modifiers and package-private design](#2-access-modifiers-and-package-private-design)
+- [3. Default, static, and private interface methods](#3-default-static-and-private-interface-methods)
+- [4. Composition vs inheritance](#4-composition-vs-inheritance)
+- [5. Object lifecycle](#5-object-lifecycle)
+- [6. `Object` class contract (`equals`, `hashCode`, `toString`)](#6-object-class-contract-equals-hashcode-tostring)
+- [7. Records](#7-records)
+- [8. Sealed classes and interfaces](#8-sealed-classes-and-interfaces)
+- [9. Nested, inner, local, and anonymous classes](#9-nested-inner-local-and-anonymous-classes)
+- [Exercises](#exercises)
 
 ## 1. Static vs instance initialization order
 

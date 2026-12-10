@@ -1,8 +1,20 @@
 # Exception handling
 
-This chapter skips introductory `try/catch` syntax and focuses on how Java's exception hierarchy works, where `finally` and resource cleanup go wrong, how suppressed and chained exceptions preserve root causes, and when to throw vs return a sealed result type.
-
 All examples target Java 25 LTS and compile without preview flags.
+
+## Table of contents
+
+- [1. Exception hierarchy](#1-exception-hierarchy)
+- [2. Checked vs unchecked exceptions](#2-checked-vs-unchecked-exceptions)
+- [3. `try`, `catch`, `finally`](#3-try-catch-finally)
+- [4. `throw` vs `throws`](#4-throw-vs-throws)
+- [5. Multiple `catch` blocks and multi-catch](#5-multiple-catch-blocks-and-multi-catch)
+- [6. Try-with-resources](#6-try-with-resources)
+- [7. Suppressed exceptions](#7-suppressed-exceptions)
+- [8. Exception propagation and stack trace cost](#8-exception-propagation-and-stack-trace-cost)
+- [9. Exception chaining](#9-exception-chaining)
+- [10. Custom exceptions](#10-custom-exceptions)
+- [Exercises](#exercises)
 
 ## 1. Exception hierarchy
 

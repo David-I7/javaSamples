@@ -1,8 +1,18 @@
 # Generics
 
-This chapter skips introductory `Box<T>` syntax and focuses on how Java's generic type system actually works under the hood: bounds and recursive self-types, variance, PECS and wildcard capture, target typing, type erasure and bridge methods, heap pollution with `@SafeVarargs`, and recovering runtime type information with type tokens.
-
 All examples target Java 25 LTS and compile without preview flags.
+
+## Table of contents
+
+- [1. Generic declarations: the non-obvious parts](#1-generic-declarations-the-non-obvious-parts)
+- [2. Type bounds, multiple bounds, and recursive bounds](#2-type-bounds-multiple-bounds-and-recursive-bounds)
+- [3. Variance: invariance, covariance, and contravariance](#3-variance-invariance-covariance-and-contravariance)
+- [4. Wildcards, PECS, and wildcard capture](#4-wildcards-pecs-and-wildcard-capture)
+- [5. Type inference and target typing](#5-type-inference-and-target-typing)
+- [6. Type erasure and bridge methods](#6-type-erasure-and-bridge-methods)
+- [7. Raw types, heap pollution, and `@SafeVarargs`](#7-raw-types-heap-pollution-and-safevarargs)
+- [8. Generic restrictions and type tokens](#8-generic-restrictions-and-type-tokens)
+- [Exercises](#exercises)
 
 ## 1. Generic declarations: the non-obvious parts
 
