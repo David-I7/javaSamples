@@ -1,0 +1,30 @@
+spring:
+
+  application:
+    name: rabbitMQQuickstart
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: admin
+    password: admin
+    listener:
+      simple:
+        default-requeue-rejected: false
+        retry:
+          enabled: true
+          max-retries: 3
+          initial-interval: 1000ms
+          multiplier: 2.0
+          max-interval: 10000ms
+
+  mvc:
+    problemdetails:
+      enabled: true
+
+server:
+  port: 8080
+
+app:
+  webhook:
+    payment-url: http://localhost:${server.port}/webhooks/payment
